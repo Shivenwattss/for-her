@@ -1,4 +1,3 @@
-// One clean copy of the site's interaction logic.
 const enterBtn = document.getElementById('enterBtn');
 const world = document.getElementById('world');
 
@@ -27,7 +26,6 @@ const reasons = [
 
 let reasonIndex = 0;
 const reasonBtn = document.getElementById('reasonBtn');
-
 if (reasonBtn) {
   reasonBtn.addEventListener('click', () => {
     const text = document.getElementById('reasonText');
@@ -38,8 +36,6 @@ if (reasonBtn) {
   });
 }
 
-// Reveal animation, with a graceful fallback for older browsers.
-const revealItems = document.querySelectorAll('.reveal');
 if ('IntersectionObserver' in window) {
   const observer = new IntersectionObserver(entries => {
     entries.forEach(entry => {
@@ -49,7 +45,7 @@ if ('IntersectionObserver' in window) {
       }
     });
   }, { threshold: 0.12 });
-  revealItems.forEach(el => observer.observe(el));
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 } else {
-  revealItems.forEach(el => el.classList.add('visible'));
+  document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
 }
