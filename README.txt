@@ -1,20 +1,9 @@
-FOR KANU - PINTEREST STYLE WEBSITE
+For Kanu - website package
 
-This ZIP contains a fresh, clean static website with the Pinterest-inspired masonry photo layout.
-It includes the images folder with the 12 memory photos and Shimla/Manali photos.
+Keep index.html, style.css, script.js together in the root.
+Place your photos in the images folder with these exact names:
+memory01.jpg through memory12.jpg, shimla.jpg, manali.jpg.
 
-FILES:
-- index.html
-- style.css
-- script.js
-- images/
-
-TO DEPLOY TO GITHUB PAGES:
-1. Extract the ZIP.
-2. Open your GitHub repository.
-3. Upload/replace index.html, style.css, script.js, and the images folder contents.
-4. Make sure image files remain inside the images folder.
-5. Commit changes to main.
-6. Wait a minute, then refresh your GitHub Pages URL with Ctrl+Shift+R.
-
-Image paths are set to images/memory01.jpg through memory12.jpg, images/shimla.jpg, and images/manali.jpg.
+The site's original layout and text have been preserved.
+The JavaScript was cleaned up to remove duplicate code and includes a fallback
+for browsers without IntersectionObserver.
