@@ -691,3 +691,64 @@ footer {
         width: 90%;
     }
 }
+/* FIX: NOTES SECTION WIDTH AND CARD WRAPPING */
+.notes {
+    width: 100%;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+.notes h2 {
+    width: 100%;
+    max-width: 100%;
+    text-align: center;
+}
+
+.notes-grid {
+    display: grid;
+    width: 100%;
+    max-width: 1000px;
+    margin: 45px auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    box-sizing: border-box;
+}
+
+.notes-grid article {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 30px;
+}
+
+.notes-grid article p {
+    width: 100%;
+    max-width: 100%;
+    font-size: 18px;
+    line-height: 1.7;
+    word-break: normal;
+    overflow-wrap: break-word;
+}
+
+/* Mobile layout */
+@media screen and (max-width: 600px) {
+    .notes {
+        width: 100%;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .notes-grid {
+        grid-template-columns: 1fr;
+        width: 100%;
+        gap: 18px;
+    }
+
+    .notes-grid article {
+        padding: 24px;
+    }
+}
