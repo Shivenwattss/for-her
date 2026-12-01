@@ -655,3 +655,39 @@ footer {
     font-size: 54px;
   }
 }
+/* FIX NOTES / FLASHCARD LAYOUT */
+.notes {
+    width: 100%;
+    overflow: visible;
+}
+
+.notes-grid {
+    width: min(850px, 90%);
+    max-width: 850px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.notes-grid article {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 28px;
+    border-radius: 16px;
+}
+
+.notes-grid article p {
+    font-size: 19px;
+    line-height: 1.65;
+    overflow-wrap: break-word;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .notes-grid {
+        grid-template-columns: 1fr;
+        width: 90%;
+    }
+}
